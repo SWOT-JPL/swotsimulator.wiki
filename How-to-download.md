@@ -17,6 +17,7 @@ To get the last version in development:
     git pull origin develop
 ```
 * Download example data
+
 WARNING: we had to remove the example data from the input_field directory as we can't (and don't want to) git data that are too large. This data are available under this link: http://swot.jpl.nasa.gov/science/resources/ 
 Before running the example:
   - click on swotsimulator_largedata.zip to download the data,
