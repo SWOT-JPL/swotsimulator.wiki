@@ -2,4 +2,4 @@
 
 [How To](https://github.com/SWOTsimulator/swotsimulator/wiki/How-to-download) (How to download/maintain/push code)
 
-[FORUM](https://discord.gg/furN2eB) (Go to forum discussion)
+[FORUM](https://forum.oceandatalab.com/forum-3.html) (Go to forum discussion)
